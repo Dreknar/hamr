@@ -2,9 +2,11 @@
 
 <img src="images/window.svg" alt="A stained glass window with a wolf, one half in cold colors and one half in warm ones" width="160">
 
-Dark and light themes for **Zed**, **Slack** and **Discord** in the colors of the [Nine Realms](https://github.com/Dreknar/nine-realms) palette. Deep blue leads, backed by cold iron, tarnished gold and dried blood.
+A collection of dark and light themes for different apps, all in the colors of the [Nine Realms](https://github.com/Dreknar/nine-realms) palette. Deep blue leads, backed by cold iron, tarnished gold and dried blood.
 
 In Norse belief, the *hamr* is the outer shape of a person. Those who could change it took on the skin of a wolf or the feathers of a falcon and stayed themselves underneath. Here the apps change their skin, and the palette stays the same.
+
+The collection starts with three apps:
 
 | App | What you get | Install |
 |---|---|---|
@@ -77,6 +79,8 @@ python3 scripts/build_themes.py
 | `zed/` | A complete Zed extension |
 | `slack/`, `discord/` | Theme values and guides |
 | `docs/` | Presentation |
+
+To add an app, keep its colors in `scripts/` as palette steps, write its files from `scripts/build_themes.py` into a folder named after the app, and add a row to the table at the top.
 
 The build stops when text falls below a contrast of 4.5:1.
 
