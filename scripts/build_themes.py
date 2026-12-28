@@ -1,4 +1,4 @@
-"""Build the Zed, Slack and Discord themes from the Nine Realms palette.
+"""Build the themes of every app from the Nine Realms palette.
 
 Usage: python3 scripts/build_themes.py
 """
