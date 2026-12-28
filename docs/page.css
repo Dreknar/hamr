@@ -1,0 +1,39 @@
+/* Page parts that only Hamr needs. The shared look is in presentation_style.css */
+.hero+.cards{margin-top:40px}
+.settings{margin-block:14px}
+.only_light,.only_dark{display:none}
+:root[data-mode=dark] .only_dark,:root[data-mode=light] .only_light{display:block}
+.steps{margin-bottom:16px}
+.paste{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:16px}
+.paste .well{flex:1 1 320px;overflow-wrap:anywhere}
+
+/* Color buttons */
+.colors{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:16px}
+.color{display:grid;grid-template-columns:36px 1fr;gap:0 12px;align-items:center;min-height:56px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--well);text-align:left;font-size:14px;line-height:1.35}
+.color:hover{border-color:var(--link)}
+.color i{grid-row:span 2;width:36px;height:36px;border:1px solid var(--edge);border-radius:8px}
+.color small{color:var(--muted);font-size:13px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:16px;font-size:15px}
+.facts b{color:var(--tone)}
+
+/* App drawings */
+.mock{display:grid;overflow:hidden;border-radius:10px;font-size:14px;line-height:1.5}
+.mock p{margin:0;color:inherit;font-size:14px}
+.mock .channel{display:flex;align-items:center;gap:8px;padding:5px 10px;border-radius:7px}
+.mock .badge{margin-left:auto;padding:0 8px;border-radius:9px;color:#fff;font-size:12px}
+.mock .dot{width:9px;height:9px;border-radius:50%}
+.slack_mock{grid-template-columns:minmax(150px,230px) minmax(0,1fr);min-height:250px;color:#fff}
+.slack_mock nav{padding:14px 10px}
+.slack_mock main{padding:16px 20px}
+.discord_mock{grid-template-columns:minmax(130px,200px) minmax(0,1fr);min-height:230px}
+.discord_mock nav{padding:14px 10px;background:var(--shade)}
+.discord_mock main{display:flex;flex-direction:column;padding:16px 20px;gap:12px}
+.discord_mock .field{margin-top:auto;padding:10px 14px;border-radius:8px;background:var(--shade)}
+.message b{margin-right:8px}
+
+@media(max-width:480px){
+  .colors{grid-template-columns:1fr}
+  .slack_mock,.discord_mock{grid-template-columns:118px minmax(0,1fr)}
+  .slack_mock main,.discord_mock main{padding-inline:12px}
+  .message b{display:block}
+}
