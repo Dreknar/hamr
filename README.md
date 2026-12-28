@@ -1,10 +1,10 @@
 # Hamr
 
-<img src="images/window.svg" alt="A stained glass window with a wolf, one half in cold colors and one half in warm ones" width="160">
+<img src="images/logo.svg" alt="A wolf head cut into colored pieces, one half cold and one half warm" width="96">
 
 A collection of dark and light themes for different apps, all in the colors of the [Nine Realms](https://github.com/Dreknar/nine-realms) palette. Deep blue leads, backed by cold iron, tarnished gold and dried blood.
 
-In Norse belief, the *hamr* is the outer shape of a person. Those who could change it took on the skin of a wolf or the feathers of a falcon and stayed themselves underneath. Here the apps change their skin, and the palette stays the same.
+In Norse belief, the *hamr* is the outer shape of a person. Those who could change it took on the skin of a wolf or the feathers of a falcon and stayed themselves underneath. Here the apps change their skin, and the palette stays the same. The logo is a wolf halfway through that change: one side cold, one side warm.
 
 The collection starts with three apps:
 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="logo_title">
+<title id="logo_title">Hamr: a wolf with one cold and one warm side</title>
+<rect x="4" y="4" width="504" height="504" rx="120" fill="#0d1d2e" stroke="#3a3f45" stroke-width="8"/>
+<path fill="#a2abd9" stroke="#a2abd9" stroke-width="12" stroke-linejoin="round" fill-rule="evenodd" d="M206.7 184.5L142.0 94.2L119.3 206.5L165.3 222.8Z"/>
+<path fill="#719ccc" stroke="#719ccc" stroke-width="12" stroke-linejoin="round" fill-rule="evenodd" d="M244.5 204.6L225.0 198.9L186.3 234.7L227.1 262.8L244.5 254.7Z"/>
+<path fill="#89b6c6" stroke="#89b6c6" stroke-width="12" stroke-linejoin="round" fill-rule="evenodd" d="M153.5 243.1L112.5 228.5L80.1 307.8L118.8 334.4L141.2 280.0Z"/>
+<path fill="#8b94c9" stroke="#8b94c9" stroke-width="12" stroke-linejoin="round" fill-rule="evenodd" d="M194.9 319.2L157.9 300.0L137.7 348.9L169.9 377.8L199.4 387.7Z"/>
+<path fill="#a7c2e0" stroke="#a7c2e0" stroke-width="12" stroke-linejoin="round" fill-rule="evenodd" d="M244.5 280.1L234.2 284.8L217.7 314.6L222.8 392.5L244.5 392.5Z"/>
+<path fill="#dfdeda" stroke="#dfdeda" stroke-width="6" stroke-linejoin="round" fill-rule="evenodd" d="M212.2 289.8L161.2 259.6L164.4 279.6L202.5 301.1Z"/>
+<path fill="#c5886a" stroke="#c5886a" stroke-width="12" stroke-linejoin="round" fill-rule="evenodd" d="M305.3 184.5L346.7 222.8L392.7 206.5L370.0 94.2Z"/>
+<path fill="#d17e79" stroke="#d17e79" stroke-width="12" stroke-linejoin="round" fill-rule="evenodd" d="M267.5 204.6L267.5 254.7L284.9 262.8L325.7 234.7L287.0 198.9Z"/>
+<path fill="#c3ab7c" stroke="#c3ab7c" stroke-width="12" stroke-linejoin="round" fill-rule="evenodd" d="M358.5 243.1L370.8 280.0L393.2 334.4L431.9 307.8L399.5 228.5Z"/>
+<path fill="#d6a086" stroke="#d6a086" stroke-width="12" stroke-linejoin="round" fill-rule="evenodd" d="M317.1 319.2L312.6 387.7L342.1 377.8L374.3 348.9L354.1 300.0Z"/>
+<path fill="#e4b0ab" stroke="#e4b0ab" stroke-width="12" stroke-linejoin="round" fill-rule="evenodd" d="M267.5 280.1L267.5 392.5L289.2 392.5L294.3 314.6L277.8 284.8Z"/>
+<path fill="#dfdeda" stroke="#dfdeda" stroke-width="6" stroke-linejoin="round" fill-rule="evenodd" d="M299.8 289.8L309.5 301.1L347.6 279.6L350.8 259.6Z"/>
+<path fill="#dfdeda" stroke="#dfdeda" stroke-width="12" stroke-linejoin="round" fill-rule="evenodd" d="M230.6 415.5L234.9 424.1L256.0 438.2L277.1 424.1L281.4 415.5Z"/>
+</svg>
