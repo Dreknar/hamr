@@ -1,0 +1,7 @@
+id = "hamr-theme"
+name = "Hamr Theme"
+description = "GrimDark dark and light themes in the colors of the Nine Realms palette."
+version = "1.0.0"
+schema_version = 1
+authors = ["Dreknar"]
+repository = "https://github.com/Dreknar/hamr"

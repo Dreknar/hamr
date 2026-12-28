@@ -1,0 +1,74 @@
+{
+  "niflheim_dark": {
+    "colors": [
+      "#141c27",
+      "#31567e",
+      "#0d141d",
+      "#1f4450",
+      "#49507b"
+    ],
+    "gradient_angle": 225,
+    "base_mix": 60,
+    "base_theme": 1
+  },
+  "niflheim_light": {
+    "colors": [
+      "#eef1f4",
+      "#c1d1e4",
+      "#dadee5",
+      "#c0d3da",
+      "#cacee2"
+    ],
+    "gradient_angle": 225,
+    "base_mix": 60,
+    "base_theme": 2
+  },
+  "muspelheim_dark": {
+    "colors": [
+      "#141c27",
+      "#31567e",
+      "#0d141d",
+      "#77452c",
+      "#67501e"
+    ],
+    "gradient_angle": 225,
+    "base_mix": 60,
+    "base_theme": 1
+  },
+  "muspelheim_light": {
+    "colors": [
+      "#eef1f4",
+      "#c1d1e4",
+      "#dadee5",
+      "#e1cabf",
+      "#d8cebb"
+    ],
+    "gradient_angle": 225,
+    "base_mix": 60,
+    "base_theme": 2
+  },
+  "vanaheim_dark": {
+    "colors": [
+      "#141c27",
+      "#31567e",
+      "#0d141d",
+      "#305d57",
+      "#375e42"
+    ],
+    "gradient_angle": 225,
+    "base_mix": 60,
+    "base_theme": 1
+  },
+  "vanaheim_light": {
+    "colors": [
+      "#eef1f4",
+      "#c1d1e4",
+      "#dadee5",
+      "#c2d4d1",
+      "#c4d4c7"
+    ],
+    "gradient_angle": 225,
+    "base_mix": 60,
+    "base_theme": 2
+  }
+}
